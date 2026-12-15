@@ -64,7 +64,7 @@ jobs:
             npm_platform: linux
             npm_arch: arm64
 
-          - os: macos-latest
+          - os: macos-26-intel
             vsce_platform: darwin
             vsce_arch: x64
             npm_platform: darwin
